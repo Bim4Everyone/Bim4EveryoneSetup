@@ -1,4 +1,7 @@
 **v26.12.01**  
+____
+
+**v26.12.01**  
 [BIM4Everyone.lib](https://github.com/Bim4Everyone/BIM4Everyone/compare/v26.11.01...v26.12.01)
 
  - Templates: Добавлены параметры АР ([#61](https://github.com/Bim4Everyone/BIM4Everyone/pull/61))
