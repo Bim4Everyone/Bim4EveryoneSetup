@@ -1,3 +1,43 @@
+**v26.12.01**  
+[BIM4Everyone.lib](https://github.com/Bim4Everyone/BIM4Everyone/compare/v26.11.01...v26.12.01)
+
+ - Templates: Добавлены параметры АР ([#61](https://github.com/Bim4Everyone/BIM4Everyone/pull/61))
+
+[01.BIM.extension](https://github.com/Bim4Everyone/BIMExtensions/compare/v26.11.01...v26.12.01)
+
+ - RevitClashDetective: Добавлено сообщение о неверном xml формате при NRE ([#331](https://github.com/Bim4Everyone/BIMExtensions/pull/331))
+ - RevitClashDetective: Добавлено сообщение о неверном xml формате при NRE ([#330](https://github.com/Bim4Everyone/BIMExtensions/pull/330))
+ - RevitExportSpecToExcel: Добавлен выбор выделенных спецификаций ([#329](https://github.com/Bim4Everyone/BIMExtensions/pull/329))
+ - RevitBuildCoordVolumes: Добавление алгоритмов построения геометрический объектов ([#328](https://github.com/Bim4Everyone/BIMExtensions/pull/328))
+ - RevitValueModifier: Добавление записи числовых параметров ([#327](https://github.com/Bim4Everyone/BIMExtensions/pull/327))
+
+[02.AR.extension](https://github.com/Bim4Everyone/ARExtensions/compare/v26.11.01...v26.12.01)
+
+ - RevitFinishingWalls: Добавлена корректировка контура помещения при наличии разрывов ([#129](https://github.com/Bim4Everyone/ARExtensions/pull/129))
+ - RevitDeclarations:  Добавлен функционал обработки зависимых машино-мест ([#128](https://github.com/Bim4Everyone/ARExtensions/pull/128))
+ - RevitEnumerateBySpline: Изменена существующая кнопка плагина под новый плагин ([#127](https://github.com/Bim4Everyone/ARExtensions/pull/127))
+ - RevitEnumerateBySpline: Добавлен плагин нумерации помещений по линии ([#126](https://github.com/Bim4Everyone/ARExtensions/pull/126))
+
+[03.KR.extension](https://github.com/Bim4Everyone/KRExtensions/compare/v26.11.01...v26.12.01)
+
+ - RevitPunchingRebar: Доработана методика размещения каркасов ([#78](https://github.com/Bim4Everyone/KRExtensions/pull/78))
+ - RevitPunchingRebar: Добавлен плагин "Поперечное армирование" ([#76](https://github.com/Bim4Everyone/KRExtensions/pull/76))
+ - RevitPunchingRebar: Добавление плагина ([#77](https://github.com/Bim4Everyone/KRExtensions/pull/77))
+ - RevitPackageDocumentation: Решение проблемы зависания Revit. Изменен функционал фильтрации  ([#75](https://github.com/Bim4Everyone/KRExtensions/pull/75))
+
+[04.OV-VK.extension](https://github.com/Bim4Everyone/HVACExtension/compare/v26.11.01...v26.12.01)
+
+ - RevitClashDetective: Добавлено сообщение о неверном xml формате при NRE ([#181](https://github.com/Bim4Everyone/HVACExtension/pull/181))
+ - RevitSleeves: Исправлено определение точки вставки гильз в стенах ([#180](https://github.com/Bim4Everyone/HVACExtension/pull/180))
+ - Задание СС(СППЗ): Доработка алгоритма работы с плагином ([#179](https://github.com/Bim4Everyone/HVACExtension/pull/179))
+
+[Bim4EveryoneSetup](https://github.com/Bim4Everyone/Bim4EveryoneSetup/compare/v26.11.01...v26.12.01)
+
+ - Bump the dotnet group with 1 update ([#37](https://github.com/Bim4Everyone/Bim4EveryoneSetup/pull/37))
+ - Bump appleboy/telegram-action from 1.1.1 to 1.1.2 in the dotnet group ([#36](https://github.com/Bim4Everyone/Bim4EveryoneSetup/pull/36))
+
+____
+
 **v26.11.01**  
 [01.BIM.extension](https://github.com/Bim4Everyone/BIMExtensions/compare/v26.10.01...v26.11.01)
 
