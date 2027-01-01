@@ -1,3 +1,56 @@
+**v27.01.01**  
+[BIM4Everyone.lib](https://github.com/Bim4Everyone/BIM4Everyone/compare/v26.12.01...v27.01.01)
+
+ - Обновлены библиотеки фреймворка
+ - Revert "Обновление библиотек под новые параметры Аудитора" ([#64](https://github.com/Bim4Everyone/BIM4Everyone/pull/64))
+ - Обновление библиотек под новые параметры Аудитора ([#63](https://github.com/Bim4Everyone/BIM4Everyone/pull/63))
+ - Templates: Добавлены параметры ВИС-аудитор ([#62](https://github.com/Bim4Everyone/BIM4Everyone/pull/62))
+
+[01.BIM.extension](https://github.com/Bim4Everyone/BIMExtensions/compare/v26.12.01...v27.01.01)
+
+ - RevitClashDetective: Исправлено объединение отчетов ([#340](https://github.com/Bim4Everyone/BIMExtensions/pull/340))
+ - RevitClashDetective: Исправлено объединение отчетов ([#339](https://github.com/Bim4Everyone/BIMExtensions/pull/339))
+ - RevitOpeningPlacement: Заканчивать команду, если ничего не выбрано ([#338](https://github.com/Bim4Everyone/BIMExtensions/pull/338))
+ - RevitClashes: Восстановление совместимости прогресс диалога со старыми плагинами ([#337](https://github.com/Bim4Everyone/BIMExtensions/pull/337))
+ - RevitClashes: Восстановление совместимости прогресс диалога со старыми плагинами ([#336](https://github.com/Bim4Everyone/BIMExtensions/pull/336))
+ - Коллизии: Обновление панели под одну кнопку плагина ([#332](https://github.com/Bim4Everyone/BIMExtensions/pull/332))
+ - RevitClashDetective: Плагин портирован на одно окно на WPF-UI ([#335](https://github.com/Bim4Everyone/BIMExtensions/pull/335))
+ - RevitClashDetective: Плагин портирован на одно окно на WPF-UI ([#334](https://github.com/Bim4Everyone/BIMExtensions/pull/334))
+ - RevitSetCoordParams: Добавление 5 категорий ([#333](https://github.com/Bim4Everyone/BIMExtensions/pull/333))
+
+[02.AR.extension](https://github.com/Bim4Everyone/ARExtensions/compare/v26.12.01...v27.01.01)
+
+ - RevitFinishing: Исправление алгоритма поиска ближайших стен.  ([#138](https://github.com/Bim4Everyone/ARExtensions/pull/138))
+ - RevitFinishing: Добавлено окно предупреждений и ошибок.  ([#137](https://github.com/Bim4Everyone/ARExtensions/pull/137))
+ - RevitFinishing: Исправление ошибки фильтрации, отображения элементов в списке ([#136](https://github.com/Bim4Everyone/ARExtensions/pull/136))
+ - RevitFinishing: Добавление функций интерфейса, алгоритма обнаружения элементов отделки. ([#135](https://github.com/Bim4Everyone/ARExtensions/pull/135))
+ - RevitEnumerateBySpline: Корректировка размеров окна, получение параметров помещений ([#134](https://github.com/Bim4Everyone/ARExtensions/pull/134))
+ - RevitLintelsManager: Создание кнопки плагина ([#132](https://github.com/Bim4Everyone/ARExtensions/pull/132))
+ - RevitLintelsManager: Добавлен плагин для работы с архитектурными перемычками ([#133](https://github.com/Bim4Everyone/ARExtensions/pull/133))
+ - RevitRoomExtrusions: Добавление проверки поврежденных контуров ([#131](https://github.com/Bim4Everyone/ARExtensions/pull/131))
+
+[03.KR.extension](https://github.com/Bim4Everyone/KRExtensions/compare/v26.12.01...v27.01.01)
+
+ - RevitPackageDocumentation: Исправлено формирование списка типов видовых экранов ([#79](https://github.com/Bim4Everyone/KRExtensions/pull/79))
+
+[04.OV-VK.extension](https://github.com/Bim4Everyone/HVACExtension/compare/v26.12.01...v27.01.01)
+
+ - RevitClashDetective: Исправлено объединение отчетов ([#190](https://github.com/Bim4Everyone/HVACExtension/pull/190))
+ - RevitClashes: Восстановление совместимости прогресс диалога со старыми плагинами ([#189](https://github.com/Bim4Everyone/HVACExtension/pull/189))
+ - Немоделируемые: Обновление шаблона ([#188](https://github.com/Bim4Everyone/HVACExtension/pull/188))
+ - RevitClashDetective: Плагин портирован на одно окно на WPF-UI ([#187](https://github.com/Bim4Everyone/HVACExtension/pull/187))
+ - RevitUnmodelingMep: Дополнения к копированию конфигураций ([#186](https://github.com/Bim4Everyone/HVACExtension/pull/186))
+ - Немоделируемые: Обновление по запросам проектировщиков ([#183](https://github.com/Bim4Everyone/HVACExtension/pull/183))
+ - RevitUnmodelingMep: Обновление по запросам проектировщиков ([#184](https://github.com/Bim4Everyone/HVACExtension/pull/184))
+
+[Bim4EveryoneSetup](https://github.com/Bim4Everyone/Bim4EveryoneSetup/compare/v26.12.01...v27.01.01)
+
+ - Bump the dotnet group with 1 update ([#39](https://github.com/Bim4Everyone/Bim4EveryoneSetup/pull/39))
+ - Bump the dotnet group with 1 update ([#38](https://github.com/Bim4Everyone/Bim4EveryoneSetup/pull/38))
+ - Обновлен CHANGELOG.md
+
+____
+
 **v26.12.01**  
 ____
 
